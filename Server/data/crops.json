@@ -1,0 +1,189 @@
+[
+  {
+    "name": "Wheat",
+    "scientificName": "Triticum aestivum",
+    "cropType": "Cereal",
+    "season": "Winter (Rabi)",
+    "growthPeriod": "5-6 months",
+    "sowingTime": "October-November",
+    "harvestTime": "March-April",
+    "climate": "10-25°C, 300-900 mm rainfall",
+    "soilType": "Loamy soil",
+    "optimalPh": { "min": 6.0, "max": 7.5 },
+    "optimalMoisture": { "min": 45, "max": 65 },
+    "npkTarget": { "n": 120, "p": 60, "k": 40 },
+    "waterRequirementMm": 520,
+    "recommendedPesticides": ["Carbendazim", "Trifloxystrobin", "Propiconazole"],
+    "recommendedFertilizers": ["Nitrogen (Urea)", "Phosphorus (DAP)", "Potassium (MOP)"],
+    "commonPests": [
+      {
+        "name": "Yellow Rust (Stripe Rust)",
+        "symptoms": "Yellow-orange powdery stripes arranged linearly on leaves.",
+        "prevention": "Sow rust-resistant varieties and avoid excess nitrogen.",
+        "treatment": "Spray Propiconazole 25% EC at 1 ml/liter at first sighting."
+      },
+      {
+        "name": "Wheat Aphids",
+        "symptoms": "Curling leaves, sticky honeydew, stunted earheads.",
+        "prevention": "Encourage ladybird predators and monitor margins weekly.",
+        "treatment": "Neem oil 1500 ppm or Imidacloprid 17.8% SL at threshold."
+      }
+    ],
+    "marketPricePerQuintal": 2425,
+    "imageUrl": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=900&q=80",
+    "description": "Staple winter cereal crop requiring cool germination temperatures and bright sunshine during grain filling for peak protein yield."
+  },
+  {
+    "name": "Rice",
+    "scientificName": "Oryza sativa",
+    "cropType": "Cereal",
+    "season": "Monsoon (Kharif)",
+    "growthPeriod": "4-5 months",
+    "sowingTime": "June-July",
+    "harvestTime": "October-November",
+    "climate": "22-35°C, 1000-1500 mm rainfall",
+    "soilType": "Clay or Alluvial loam",
+    "optimalPh": { "min": 5.5, "max": 7.0 },
+    "optimalMoisture": { "min": 60, "max": 85 },
+    "npkTarget": { "n": 110, "p": 55, "k": 55 },
+    "waterRequirementMm": 1200,
+    "recommendedPesticides": ["Tricyclazole", "Cartap Hydrochloride", "Chlorantraniliprole"],
+    "recommendedFertilizers": ["Neem-Coated Urea", "DAP", "Zinc Sulphate"],
+    "commonPests": [
+      {
+        "name": "Rice Blast",
+        "symptoms": "Spindle-shaped lesions with grey centers on leaves and neck.",
+        "prevention": "Use certified disease-free seed and alternate wetting & drying (AWD).",
+        "treatment": "Apply Tricyclazole 75% WP at 0.6 g/liter."
+      },
+      {
+        "name": "Yellow Stem Borer",
+        "symptoms": "Dead hearts during vegetative stage and white ears at heading.",
+        "prevention": "Install pheromone traps (5/acre) and clip seedling tips.",
+        "treatment": "Apply Chlorantraniliprole 0.4% GR at 4 kg/acre."
+      }
+    ],
+    "marketPricePerQuintal": 2380,
+    "imageUrl": "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?auto=format&fit=crop&w=900&q=80",
+    "description": "High-yielding Basmati and paddy varieties thrive in warm humid zones with Alternate Wetting and Drying (AWD) irrigation."
+  },
+  {
+    "name": "Maize",
+    "scientificName": "Zea mays",
+    "cropType": "Cereal",
+    "season": "Kharif & Rabi",
+    "growthPeriod": "3.5-4 months",
+    "sowingTime": "June-July / October",
+    "harvestTime": "September-October / February",
+    "climate": "18-32°C, 500-800 mm rainfall",
+    "soilType": "Well-drained Loamy soil",
+    "optimalPh": { "min": 5.8, "max": 7.2 },
+    "optimalMoisture": { "min": 45, "max": 68 },
+    "npkTarget": { "n": 135, "p": 65, "k": 50 },
+    "waterRequirementMm": 580,
+    "recommendedPesticides": ["Emamectin Benzoate", "Spinetoram", "Azadirachtin"],
+    "recommendedFertilizers": ["NPK 12-32-16", "Urea", "Potash"],
+    "commonPests": [
+      {
+        "name": "Fall Armyworm",
+        "symptoms": "Ragged whorl feeding holes and sawdust-like frass.",
+        "prevention": "Deep summer ploughing and intercropping with pulses.",
+        "treatment": "Spray Emamectin Benzoate 5% SG at 0.4 g/liter into leaf whorls."
+      }
+    ],
+    "marketPricePerQuintal": 2225,
+    "imageUrl": "https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=900&q=80",
+    "description": "Versatile food and fodder cereal sensitive to waterlogging; critical irrigation stages are knee-high, tasseling, and silking."
+  },
+  {
+    "name": "Soybeans",
+    "scientificName": "Glycine max",
+    "cropType": "Oilseed",
+    "season": "Monsoon (Kharif)",
+    "growthPeriod": "3-3.5 months",
+    "sowingTime": "June-July",
+    "harvestTime": "September-October",
+    "climate": "20-30°C, 600-900 mm rainfall",
+    "soilType": "Well-drained Black Cotton or Loamy",
+    "optimalPh": { "min": 6.0, "max": 7.0 },
+    "optimalMoisture": { "min": 45, "max": 65 },
+    "npkTarget": { "n": 40, "p": 60, "k": 40 },
+    "waterRequirementMm": 500,
+    "recommendedPesticides": ["Thiamethoxam", "Quinalphos", "Hexaconazole"],
+    "recommendedFertilizers": ["Rhizobium Inoculant", "Single Super Phosphate", "Sulphur"],
+    "commonPests": [
+      {
+        "name": "Girdle Beetle",
+        "symptoms": "Twin ring-like cuts on stem causing drooping leaves.",
+        "prevention": "Timely sowing and removal of infested twigs early.",
+        "treatment": "Spray Thiamethoxam 12.6% + Lambda-cyhalothrin at 0.5 ml/liter."
+      }
+    ],
+    "marketPricePerQuintal": 4890,
+    "imageUrl": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=80",
+    "description": "Nitrogen-fixing legume oilseed crop that enriches soil fertility while delivering high protein and oil yields."
+  },
+  {
+    "name": "Tomatoes",
+    "scientificName": "Solanum lycopersicum",
+    "cropType": "Vegetable",
+    "season": "All Seasons (Protected & Open)",
+    "growthPeriod": "3-4 months",
+    "sowingTime": "Year-round (Nursery 25 days)",
+    "harvestTime": "65-85 days post-transplant",
+    "climate": "18-28°C, moderate humidity",
+    "soilType": "Sandy Loam rich in organic matter",
+    "optimalPh": { "min": 6.0, "max": 6.8 },
+    "optimalMoisture": { "min": 55, "max": 75 },
+    "npkTarget": { "n": 100, "p": 60, "k": 80 },
+    "waterRequirementMm": 600,
+    "recommendedPesticides": ["Mancozeb", "Copper Oxychloride", "Neem Azadirachtin"],
+    "recommendedFertilizers": ["NPK 19-19-19", "Calcium Nitrate", "Vermicompost"],
+    "commonPests": [
+      {
+        "name": "Early Blight",
+        "symptoms": "Dark brown concentric bullseye spots on lower mature leaves.",
+        "prevention": "Mulch soil surface and use drip irrigation to keep foliage dry.",
+        "treatment": "Apply Mancozeb 75% WP at 2.5 g/liter at 10-day intervals."
+      },
+      {
+        "name": "Fruit Borer",
+        "symptoms": "Circular entry holes in green and ripening fruits.",
+        "prevention": "Plant African marigold trap border rows around plot.",
+        "treatment": "Spray Bacillus thuringiensis (Bt) or Spinosad 45% SC."
+      }
+    ],
+    "marketPricePerQuintal": 3100,
+    "imageUrl": "https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=900&q=80",
+    "description": "High-value horticultural crop responding strongly to drip fertigation, staking, and calcium supplementation against blossom-end rot."
+  },
+  {
+    "name": "Groundnut",
+    "scientificName": "Arachis hypogaea",
+    "cropType": "Oilseed",
+    "season": "Kharif & Summer",
+    "growthPeriod": "4 months",
+    "sowingTime": "June-July / January",
+    "harvestTime": "October / May",
+    "climate": "25-33°C, 500-750 mm rainfall",
+    "soilType": "Friable Sandy Loam",
+    "optimalPh": { "min": 6.0, "max": 6.8 },
+    "optimalMoisture": { "min": 40, "max": 60 },
+    "npkTarget": { "n": 30, "p": 50, "k": 45 },
+    "waterRequirementMm": 480,
+    "recommendedPesticides": ["Tebuconazole", "Chlorpyrifos", "Neem Kernel Extract"],
+    "recommendedFertilizers": ["Gypsum (Calcium)", "Single Super Phosphate", "Boron"],
+    "commonPests": [
+      {
+        "name": "Tikka Leaf Spot",
+        "symptoms": "Circular dark brown spots surrounded by yellow halos on leaflets.",
+        "prevention": "Crop rotation with cereals and seed treatment with Trichoderma.",
+        "treatment": "Spray Tebuconazole 25.9% EC at 1 ml/liter."
+      }
+    ],
+    "marketPricePerQuintal": 6780,
+    "imageUrl": "https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=900&q=80",
+    "description": "Drought-resilient oilseed legume requiring loose topsoil for pegging and gypsum application at flowering for filled pods."
+  }
+]
+

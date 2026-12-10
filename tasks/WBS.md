@@ -44,11 +44,11 @@ npm init -y
 Once the folders are set, navigate into each and install the necessary packages.
 
 #### Tasks
-- [ ] **Environment Setup** (todo) — high priority
-- [ ] **System Architecture Design** (todo) — high priority
+- [x] **Environment Setup** (done) — high priority
+- [x] **System Architecture Design** (done) — high priority
 
 ### Milestone 2: Backend Development: 
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -117,12 +117,12 @@ Middleware verifies and authorizes user access.
 
 
 #### Tasks
-- [ ] **User Authentication and Role Management** (todo) — high priority
-- [ ] **Core Feature Logic** (todo) — high priority
-- [ ] **Admin Management Module** (todo) — medium priority
+- [x] **User Authentication and Role Management** (done) — high priority
+- [x] **Core Feature Logic** (done) — high priority
+- [x] **Admin Management Module** (done) — medium priority
 
 ### Milestone 3: Database development
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -140,11 +140,11 @@ Step 3: Create Schemas & Models
 The schemas are looks like for the Application. 
 
 #### Tasks
-- [ ] **Schema Design** (todo) — high priority
-- [ ] **Database Implementation** (todo) — high priority
+- [x] **Schema Design** (done) — high priority
+- [x] **Database Implementation** (done) — high priority
 
 ### Milestone 4: Frontend development 
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -227,12 +227,12 @@ Make an API call using the entered city name.
 Retrieve and display the respective weather information on the UI.
 
 #### Tasks
-- [ ] **Farmer Interface Development** (todo) — high priority
-- [ ] **Admin Panel Development** (todo) — medium priority
-- [ ] **Frontend-Backend Integration** (todo) — high priority
+- [x] **Farmer Interface Development** (done) — high priority
+- [x] **Admin Panel Development** (done) — medium priority
+- [x] **Frontend-Backend Integration** (done) — high priority
 
 ### Milestone 5: Project Implementation
-- **Status:** todo
+- **Status:** done
 - **Priority:** medium
 - **Due:** N/A
 
@@ -249,6 +249,6 @@ Project Screenshots:
 Finally, after finishing coding the projects we run the whole project to test it’s working process and look for bugs. Now, let’s have a final look at the working of our  Agri-Tech.
 
 #### Tasks
-- [ ] **Quality Assurance and Testing** (todo) — high priority
-- [ ] **Deployment** (todo) — high priority
+- [x] **Quality Assurance and Testing** (done) — high priority
+- [x] **Deployment** (done) — high priority
 
